@@ -13,4 +13,25 @@ Timers:
 
 Le temps d'écoute peut être arrêté si l'utilisateur rentre une bonne réponse. Alors le temps d'attente entre chaque musique démarre.
 
+<p align="center">
 <img src="https://image.noelshack.com/fichiers/2020/08/4/1582204934-process.png" alt="alt" />
+</p>
+
+# Création d'une playlist
+Lors de la création d'une playlist, il est possible d'importer une playlist via youtube ou d'ajouter les musique une à une via la sélection des musique déjà présente en base.
+Les playlist sont classés par thème:
+- Film
+- Pop
+- Française
+- Métal
+- Rock
+- Disco
+...
+<p align="center">
+<img src="https://image.noelshack.com/fichiers/2020/08/4/1582208103-create-process.png" alt="alt2" />
+</p>
+
+# Edition d'une playlist
+<p align="center">
+<img src="https://image.noelshack.com/fichiers/2020/08/4/1582209116-edit-process.png" alt="alt3" />
+</p>
